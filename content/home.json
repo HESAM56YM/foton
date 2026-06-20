@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "eyebrow": "Film & Edit Studio — [Your City]",
+    "headline": "FOTON",
+    "subheadline": "We shoot it. We cut it. You ship it.",
+    "description": "Commercials, brand films, and short-form content — filmed and edited end to end by one person who treats every frame like it has to earn its place in the cut."
+  },
+  "work": {
+    "eyebrow": "Selected Work — Frame 01–06",
+    "heading": "What we've shot & cut",
+    "intro": "A mix of commercial, narrative, and brand work. Full reel available on request.",
+    "projects": [
+      { "number": "01", "title": "[Project Name]", "category": "Commercial", "year": "2025", "image": "" },
+      { "number": "02", "title": "[Project Name]", "category": "Brand Film", "year": "2025", "image": "" },
+      { "number": "03", "title": "[Project Name]", "category": "Music Video", "year": "2024", "image": "" },
+      { "number": "04", "title": "[Project Name]", "category": "Documentary Short", "year": "2024", "image": "" },
+      { "number": "05", "title": "[Project Name]", "category": "Social / UGC", "year": "2024", "image": "" },
+      { "number": "06", "title": "[Project Name]", "category": "Event Recap", "year": "2023", "image": "" }
+    ]
+  },
+  "services": {
+    "eyebrow": "Services & Pricing",
+    "heading": "Pick your setup",
+    "intro": "Every project starts with a quick call to scope the shoot. Pricing below is a starting point — your final quote depends on scope, location, and turnaround.",
+    "plans": [
+      {
+        "num": "01",
+        "name": "Edit Only",
+        "desc": "You shoot it, I cut it. Send raw footage and get back a polished edit — color, sound, and pacing handled.",
+        "price": "from [$XXX]",
+        "period": "/ edit",
+        "features": ["Up to [X] min of raw footage", "Color grade + sound mix", "[X] rounds of revisions"]
+      },
+      {
+        "num": "02",
+        "name": "Film + Edit",
+        "desc": "Full production, one point of contact. I shoot on location and edit the final cut myself — no handoffs, no lost context.",
+        "price": "from [$X,XXX]",
+        "period": "/ project",
+        "features": ["Half-day or full-day shoot", "Concept + shot list", "Delivery in [X] business days"]
+      },
+      {
+        "num": "03",
+        "name": "Ongoing Content",
+        "desc": "A steady stream of video for brands that post often — social cuts, ad variations, behind-the-scenes.",
+        "price": "from [$X,XXX]",
+        "period": "/ month",
+        "features": ["[X] videos per month", "Dedicated editor — me", "Priority turnaround"]
+      }
+    ],
+    "note": "Rates shown are placeholders — swap in real numbers once you've set your pricing."
+  },
+  "about": {
+    "eyebrow": "About",
+    "heading": "The person behind the lens",
+    "bio": "Hi, I'm [Your Name] — I film and edit everything that comes out of FOTON myself. [X years] in, after [a relevant background or credential], I learned the best video work happens when the person holding the camera is the same person cutting the timeline. No handoffs. No notes lost in translation. Just one continuous read on the story, start to finish.",
+    "photo": "",
+    "specs": [
+      { "k": "Based in", "v": "[Your City]" },
+      { "k": "Shoots on", "v": "[Your Camera]" },
+      { "k": "Edits in", "v": "Premiere Pro / DaVinci Resolve" },
+      { "k": "Specialty", "v": "[Commercials / Brand Film / etc.]" },
+      { "k": "Turnaround", "v": "[X] business days, typical" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "heading": "What clients say",
+    "items": [
+      { "quote": "[Placeholder quote about the quality of the final video and how smooth the process felt.]", "name": "[Client Name]", "company": "[Company]", "timecode": "00:01:42:07" },
+      { "quote": "[Placeholder quote about communication and how fast the turnaround was.]", "name": "[Client Name]", "company": "[Company]", "timecode": "00:00:58:14" },
+      { "quote": "[Placeholder quote about the results the video drove for their brand.]", "name": "[Client Name]", "company": "[Company]", "timecode": "00:02:21:03" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading": "Let's make something",
+    "intro": "Tell me a bit about the project and I'll get back to you within [X] business days.",
+    "email": "hello@yourdomain.com"
+  },
+  "footer": {
+    "copyright": "© 2026 FOTON. All rights reserved.",
+    "social": [
+      { "label": "Instagram", "url": "#" },
+      { "label": "Vimeo", "url": "#" },
+      { "label": "YouTube", "url": "#" }
+    ]
+  }
+}
